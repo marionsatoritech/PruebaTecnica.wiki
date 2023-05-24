@@ -26,7 +26,7 @@ Como extra, realiza el mismo proyecto pero sobre Laravel y guardar los personaje
 
 ## Entregable
 
-Comprimir en zip, rar, 7zip todo lo necesario para la ambientacion de la prueba tecnica subir a Google personal y compartir el enlace al reclutador de RH
+Comprimir en zip, rar, 7zip todo lo necesario para la ambientacion de la prueba tecnica subir a Google personal y compartir el enlace al reclutador de RH por WhastsApp y/o al siguiente correo [reclutamiento@satoritech.com.mx](mailto:reclutamiento@satoritech.com.mx)
 
 ## Se valorará
 
