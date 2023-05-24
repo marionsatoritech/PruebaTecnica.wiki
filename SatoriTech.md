@@ -36,6 +36,8 @@ Comprimir en zip, rar, 7zip todo lo necesario para la ambientacion de la prueba 
 ## Deseable
 
 * ECMASCRIPT6
+* PHP
+* LARAVEL
 
 ## Guia de GUI 
 **La siguiente unicamente es un ejemplo de interfaz basica deseable**
