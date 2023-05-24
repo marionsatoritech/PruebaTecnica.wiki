@@ -1,0 +1,34 @@
+![SatoriTech](https://github.com/marionsatoritech/PruebaTecnica/blob/main/satoriLogo.png)
+
+# Prueba Tecnica Basico
+* HTML
+* CSS
+* JS
+
+## Bienvenido a SatoriTech
+Con objeto de evaluar tus conocimientos de tecnología, patrones de implementación y buenas prácticas te proponemos realizar una prueba de programación que nos ayudará a valorar tu candidatura.
+En las siguientes secciones te exponemos los requisitos, así como las condiciones de implementación.
+
+## Arquitectura
+* HTML
+* CSS
+* JS
+
+## Funcionalidades
+
+Consulta la api de Rick & Morty [API RICK & MORTY](https://rickandmortyapi.com/documentation/) y mediante una peticion fecth (ajax, axios ...) obten una localidad, de la misma los 5 primeros residentes y la siguiente informacion de ellos name, status, species, nombre de su origen (origin.name), image y los links de los 3 primero episodios(si es que los tienen).
+
+## Desarrollo
+
+Se permite usar frameworks o librerías (Bootstrap, JQuery, Axios...)
+
+## Se valorará
+
+1. Correcta aplicación de “Separation of concerns”.
+2. Principios SOLID
+
+## Deseable
+
+* ECMASCRIPT6
+
+
