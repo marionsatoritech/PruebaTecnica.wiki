@@ -24,6 +24,10 @@ Se permite usar frameworks o librerías (Bootstrap, JQuery, Axios...)
 
 Como extra, realiza el mismo proyecto pero sobre Laravel y guardar los personajes (name,status,species) en base de datos, para mostrarlos, existiría un segundo botón que diría, "mostrar personajes guardados" y en otra vista, mostraría el listado de los personajes.
 
+## Entregable
+
+Comprimir en zip, rar, 7zip todo lo necesario para la ambientacion de la prueba tecnica subir a Google personal y compartir el enlace al reclutador de RH
+
 ## Se valorará
 
 1. Correcta aplicación de “Separation of concerns”.
