@@ -22,6 +22,8 @@ Consulta la api de Rick & Morty [API RICK & MORTY](https://rickandmortyapi.com/d
 
 Se permite usar frameworks o librerías (Bootstrap, JQuery, Axios...)
 
+Como extra, realiza el mismo proyecto pero sobre Laravel y guardar los personajes (name,status,species) en base de datos, para mostrarlos, existiría un segundo botón que diría, "mostrar personajes guardados" y en otra vista, mostraría el listado de los personajes.
+
 ## Se valorará
 
 1. Correcta aplicación de “Separation of concerns”.
@@ -30,5 +32,9 @@ Se permite usar frameworks o librerías (Bootstrap, JQuery, Axios...)
 ## Deseable
 
 * ECMASCRIPT6
+
+## Guia de GUI 
+**La siguiente unicamente es un ejemplo de interfaz basica deseable**
+![RICK&MORTY MOCK](https://github.com/marionsatoritech/PruebaTecnica/blob/main/moko.png)
 
 
