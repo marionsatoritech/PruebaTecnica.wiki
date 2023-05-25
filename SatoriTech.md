@@ -16,7 +16,11 @@ En las siguientes secciones te exponemos los requisitos, así como las condicion
 
 ## Funcionalidades
 
-Consulta la api de Rick & Morty [API RICK & MORTY](https://rickandmortyapi.com/documentation/#rest) y mediante una peticion fecth (ajax, axios ...) obten una localidad, de la misma los 5 primeros residentes y la siguiente informacion de ellos name, status, species, nombre de su origen (origin.name), image y los links de los 3 primero episodios(si es que los tienen).
+Consulta la api de Rick & Morty [API RICK & MORTY](https://rickandmortyapi.com/documentation/#rest) y mediante una peticion fecth (ajax, axios ...) obten una localidad, de la misma los 5 primeros residentes y la siguiente informacion de ellos name, status, species, nombre de su origen (origin.name), image, link de los 3 primero episodios(si es que los tienen) y ordenados alfabeticamente.
+
+Si el id de la localidad es menor a 50 el color de fondo de la pagina web debera ser verde, si es mayor a 50 y menor a 80 debera ser azul y mayor a 80 rojo.
+
+Usar la propiedad hover sobre la imagen para cambiar el diseño del cursor, al dar click sobre la imagen del personaje desplegar un modal con la informacion del personaje.
 
 ## Desarrollo
 
