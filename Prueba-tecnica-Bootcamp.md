@@ -18,4 +18,5 @@ Recuerda que lo importante es la aplicacion de conocimientos no lo es tanto el t
 Desarrollar Migraciones, Modelos, Seeders y Factories para desarrollar la sig base de datos
 
 Un usuario puede tener una TODOLIST con varias TASK y las TASK pueden ser compartidas entre los USUARIOS
-Una tarea puede tener 0 o muchos STEPS y cada TODOLIST, TASK y STEP puede manejar los sig estados <IN PROGRESS, HOLDING, FINISHED>
+Una tarea puede tener 0 o muchos STEPS y cada TODOLIST, TASK y STEP puede manejar los sig estados <IN PROGRESS, HOLDING, FINISHED>,
+tomar en cuenta que un USUARIO puede tener unicamente un TODOLIST sin embargo un TODOLIST puede contener muchas TASK
