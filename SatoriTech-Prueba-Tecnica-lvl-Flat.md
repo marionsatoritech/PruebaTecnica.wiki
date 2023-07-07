@@ -82,7 +82,7 @@ Se requiere realizar un ecommerce el cual cuente con dos apartados globales la t
 - Los clientes pueden tener acceso unicamente a la tienda oline y los apartados correcpondientes
 - Los usuarios puede tener acceso al administrador y sus cruds
 - En caso de que un usuario edite una venta debe registrarse en LOG fecha y hora de la modificacion, campo modificado, valor anterior y valor nuevo
-- Debe exsitir un LOG donde se registren todas las ventas, folio de la venta, monto final, id del cliente
+- Debe exisitir un LOG donde se registren todas las ventas, folio de la venta, monto final, id del cliente
 - Se debe hacer uso de STRIPE SDK para procesar los pagos
 - El estado del pago debe ser actualizado atraves del webHook de Stripe (Necesario usar listener)
 
