@@ -84,6 +84,7 @@ Se requiere realizar un ecommerce el cual cuente con dos apartados globales la t
 - En caso de que un usuario edite una venta debe registrarse en LOG fecha y hora de la modificacion, campo modificado, valor anterior y valor nuevo
 - Debe exsitir un LOG donde se registren todas las ventas, folio de la venta, monto final, id del cliente
 - Se debe hacer uso de STRIPE SDK para procesar los pagos
+- El estado del pago debe ser actualizado atraves del webHook de Stripe (No es necesario usar listener)
 
 ## Entregable
 
