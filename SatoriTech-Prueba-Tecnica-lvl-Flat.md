@@ -5,7 +5,7 @@
 * SCSS - LESS
 * JS
 * Vue JS 
-> Router, Vuetify, VuexRouter, Vuetify, Vuex
+> Router, Vuetify, VueRouter, Vuetify, Vuex
 * Laravel
 > Migrations, DataBases, Seeders, Controllers, Jobs, WebHooks, Notifications, Providers, API, Services, LOG's, Laravel Excel
 
