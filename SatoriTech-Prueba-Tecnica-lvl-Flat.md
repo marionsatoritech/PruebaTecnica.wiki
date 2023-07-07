@@ -4,22 +4,9 @@
 * HTML
 * SCSS - LESS
 * JS
-* Vue JS
-> Router
-> Vuetify
-> VuexRouter
-> Vuetify
-> Vuex
+* Vue JS 
+> Router, Vuetify, VuexRouter, Vuetify, Vuex
 * Laravel
-* * - Migrations
-* * - DataBases
-* * - Seeders
-* * - Controllers
-* * - Jobs
-* * - WebHooks
-* * - Mail
-* * - Providers
-* * - API
-* * - Services
+> Migrations, DataBases, Seeders, Controllers, Jobs, WebHooks, Mail, Providers, API, Services
 
 
