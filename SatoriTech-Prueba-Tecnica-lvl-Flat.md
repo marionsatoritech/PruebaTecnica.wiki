@@ -13,7 +13,7 @@
 Con objeto de evaluar tus conocimientos de tecnología, patrones de implementación y buenas prácticas te proponemos realizar una prueba de programación que nos ayudará a valorar tu candidatura.
 En las siguientes secciones te exponemos los requisitos, así como las condiciones de implementación.
 
-Recuerda que lo importante es la aplicacion de conocimientos no lo es tanto el termino de la prueba.
+Recuerda que lo importante es la aplicacion de conocimientos no lo es tanto el termino de la prueba, sin embargo la prueba tiene un maximo de entrega de 2 semanas.
 
 Arquitectura
 
