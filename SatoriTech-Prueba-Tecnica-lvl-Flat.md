@@ -18,7 +18,14 @@ Recuerda que lo importante es la aplicacion de conocimientos no lo es tanto el t
 Arquitectura
 
 * Base de datos
-* * MySQL
+  * MySQL
 * Backend
-  * Laravel
+  * PHP - Laravel
   * MVC
+  * API
+* Frontend
+  * JavaScript - VueJs
+  * EcmaScript
+  * SPA
+
+
