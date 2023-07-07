@@ -28,4 +28,10 @@ Arquitectura
   * EcmaScript
   * SPA
 
+## Funcionalidades
+
+Se requiere realizar un ecommerce el cual cuente con dos apartados globales la tienda online, admin, dentro del apartado admin se deberan tener las opciones correspondientes (CRUD) para poder gestionar los productos, categorias, ventas, proveedores, clientes y usuarios, por el apartado de tienda online deberemos contar con una pagina principal donde se muestre el listados de productos existentes, el detalle de cada producto asi como su calificacion, inicio de sesion del usuario y perfil, y carrito de compras.
+
+
+
 
