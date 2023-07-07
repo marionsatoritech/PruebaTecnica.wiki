@@ -78,7 +78,7 @@ Se requiere realizar un ecommerce el cual cuente con dos apartados globales la t
 - Una venta puede tener N cantidad de un solo producto al igual que un ingreso
 - El inpuesto por defecto es del 16% sobre la venta
 - Se debe enviar un recibo al cleinte despues de realizar la compra
-- Debe existir un proceso que genere un reporte de ventas (Productos vendidios, cantidad x producto, total vendido al final del dia) este debe ser generado a la 11:00 PM UTC y enviado a todos los usuarios
+- Debe existir un proceso que genere un reporte de ventas en excel (Productos vendidios, cantidad x producto, total vendido al final del dia) este debe ser generado a la 11:00 PM UTC y enviado a todos los usuarios
 - Los clientes pueden tener acceso unicamente a la tienda oline y los apartados correcpondientes
 - Los usuarios puede tener acceso al administrador y sus cruds
 - En caso de que un usuario edite una venta debe registrarse en LOG fecha y hora de la modificacion, campo modificado, valor anterior y valor nuevo
