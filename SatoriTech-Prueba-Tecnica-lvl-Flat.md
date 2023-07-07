@@ -87,6 +87,7 @@ Se requiere realizar un ecommerce el cual cuente con dos apartados globales la t
 - Debe exisitir un LOG donde se registren todas las ventas, folio de la venta, monto final, id del cliente
 - Se debe hacer uso de STRIPE SDK para procesar los pagos
 - El estado del pago debe ser actualizado atraves del webHook de Stripe (Necesario usar listener)
+- Hacer uso de Validaciones en Request y al menos dos capas de validacion (Validaciones front, back)
 
 ## Entregable
 
