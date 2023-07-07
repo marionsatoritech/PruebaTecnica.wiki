@@ -39,10 +39,10 @@ Se requiere realizar un ecommerce el cual cuente con dos apartados globales la t
 > NOTA: Los siguiente son campos basicos, ademas de los descritos deben agregarse los campos necesarios para el manejo de pagos con STRIPE
 
 1. Productos
-  * Un producto es constituido por: SKU, NOMBRE, STOCK, IMAGEN, CALIFICAION
-  * Un producto puede tener una categoria asignada
-  * Un producto puede tener muchos ingresos
-  * Un producto puede estar presente en muchas ventas
+   * Un producto es constituido por: SKU, NOMBRE, STOCK, IMAGEN, CALIFICACION
+   * Un producto puede tener una categoria asignada
+   * Un producto puede tener muchos ingresos
+   * Un producto puede estar presente en muchas ventas
 2. Categorias
    * Una categoria es constituida por: ID, NOMBRE, DESCRIPCION
    * Una categoria puede tener muchos productos asignados
