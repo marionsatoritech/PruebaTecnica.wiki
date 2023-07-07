@@ -20,5 +20,5 @@ Arquitectura
 * Base de datos
 * * MySQL
 * Backend
-* * Laravel
-* * MVC
+  * Laravel
+  * MVC
