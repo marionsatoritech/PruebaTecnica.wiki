@@ -11,15 +11,15 @@
 > Vuetify
 > Vuex
 * Laravel
- > - Migrations
->  - DataBases
->  - Seeders
->  - Controllers
->  - Jobs
->  - WebHooks
->  - Mail
->  - Providers
->  - API
->  - Services
+* * - Migrations
+* * - DataBases
+* * - Seeders
+* * - Controllers
+* * - Jobs
+* * - WebHooks
+* * - Mail
+* * - Providers
+* * - API
+* * - Services
 
 
