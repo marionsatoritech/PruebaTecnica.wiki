@@ -15,6 +15,8 @@ En las siguientes secciones te exponemos los requisitos, así como las condicion
 
 Recuerda que lo importante es la aplicacion de conocimientos no lo es tanto el termino de la prueba, sin embargo la prueba tiene un maximo de entrega de 2 semanas.
 
+En todo momento deberas hacer uso del [ESTANDAR SATORI ](https://github.com/marionsatoritech/PruebaTecnica/blob/main/Estandares_Satori.pdf)
+
 Arquitectura
 
 * Base de datos
