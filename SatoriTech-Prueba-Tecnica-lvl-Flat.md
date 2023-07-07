@@ -17,3 +17,8 @@ Recuerda que lo importante es la aplicacion de conocimientos no lo es tanto el t
 
 Arquitectura
 
+* Base de datos
+* * MySQL
+* Backend
+* * Laravel
+* * MVC
