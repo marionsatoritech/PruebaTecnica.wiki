@@ -18,7 +18,7 @@ Recuerda que lo importante es la aplicacion de conocimientos no lo es tanto el t
 
 ## Funcionalidades
 
-Consulta la api de Rick & Morty [API RICK & MORTY](https://rickandmortyapi.com/documentation/#rest) y mediante una peticion fecth (ajax, axios ...) obten una localizacion, de la misma los 5 primeros residentes y la siguiente informacion de ellos name, status, species, nombre de su origen (origin.name), image, link de los 3 primero episodios(si es que los tienen) y ordenados alfabeticamente.
+Consulta la api de Rick & Morty [API RICK & MORTY](https://rickandmortyapi.com/documentation/#rest) y mediante una petición fecth (ajax, axios ...) obtén una localización obtenida de un formulario, de la misma los 5 primeros residentes y la siguiente información de ellos name, status, species, nombre de su origen (origin.name), image, link de los 3 primero episodios(si es que los tienen) y ordenados alfabeticamente.
 
 Si el id de la localidad es menor a 50 el color de fondo de la pagina web debera ser verde, si es mayor a 50 y menor a 80 debera ser azul y mayor a 80 rojo.
 
