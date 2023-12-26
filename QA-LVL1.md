@@ -1,3 +1,5 @@
+![SatoriTech](https://github.com/marionsatoritech/PruebaTecnica/blob/main/Logotipo-satoritech2022%20(2).png)
+
 # Preguntas de entrevista para QA Tester Junior 
 
 ## La siguiente lista de preguntas brinda una guia para entrevista a un QA Tester nivel junior ademas de una prueba tecnica basica
