@@ -2,3 +2,50 @@
 
 # Prueba Tecnica 
 Tomando en cuenta el sig texto realiza el diseño de los casos de prueba SIT/UIT
+
+
+Se tiene un ecommerce con dos apartados globales la tienda online, admin, cada uno con las opciones correspondientes (CRUD) para poder gestionar los productos, ingresos, categorias, ventas, proveedores, clientes y usuarios, por el apartado de tienda online contamos con una pagina principal donde se muestre el listados de productos existentes, el detalle de cada producto, inicio de sesion del usuario y perfil, y carrito de compras.
+
+1. Productos
+   * Un producto es constituido por: SKU, NOMBRE, STOCK, IMAGEN, CALIFICACION
+   * Un producto puede tener una categoria asignada
+   * Un producto puede tener muchos ingresos
+   * Un producto puede estar presente en muchas ventas
+2. Categorias
+   * Una categoria es constituida por: ID, NOMBRE, DESCRIPCION
+   * Una categoria puede tener muchos productos asignados
+3. Venta
+   * Una venta es constituida por: ID, FOLIO, FECHA, IMPUESTO, TOTAL, ESTADO
+   * Una venta puede tener muchos productos
+   * Una venta puede tener un cliente
+4. Ingresos
+   * Un ingreso es constituida por: ID, FOLIO, FECHA, TOTAL MONETARIO, TOTAL CANTIDAD, TOTAL UNITARIO o X PRODUCTO
+   * Un ingreso debe tener muchos productos
+   * Un ingreso debe tener un proveedor
+   * Un ingreso debe tener un usuario 
+5. Proveedores
+   * Un proveedor es constituido por: ID, NOMBRE, TELEFONO
+   * Un proveedor puede estar presente en muchos ingresos
+6. Clientes
+  * Un cliente es constituido por: ID, NOMBRE, TELEFONO, EMAIL ,CONTRASEÑA
+  * Un cliente puede estar presente en muchas ventas
+7. Usuarios
+  * Un usuario es constituido por: ID, NOMBRE, TELEFONO, CONTRASEÑA
+  * Un usuario puede estar presente en un ingreso
+
+### GENERALES
+
+- Todos los campos de las tablas son requeridos
+- Todos los campos de nombre y descripcion tendran una longitud maxima de 150 caracateres
+- Las contraseñas deben ser minimo 8 maximo 16 
+- El Stock minimo para venta es 1 U
+- En caso de no tener stock de algun producto se debe notificar a los usuarios por notificacion interna del ecommerce
+- Para los campos de telefono y correo se deben realizar validaciones correspondientes a longitud y formatos
+- El TOTAL CANTIDAD minimo para un ingreso es de 1
+- Debe existir un cliente logeado para realizar la venta
+- Una venta puede tener N cantidad de un solo producto al igual que un ingreso
+- El inpuesto por defecto es del 16% sobre la venta
+- Se debe enviar un recibo al cleinte despues de realizar la compra
+- Debe existir un proceso que genere un reporte de ventas en excel (Productos vendidios, cantidad x producto, total vendido al final del dia) este debe ser generado a la 11:00 PM UTC y enviado a todos los usuarios
+- Los clientes pueden tener acceso unicamente a la tienda oline y los apartados correspondientes
+- Los usuarios puede tener acceso al administrador y sus cruds
